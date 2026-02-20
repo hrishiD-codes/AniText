@@ -1,0 +1,1 @@
+AniText Plugin Readme 
